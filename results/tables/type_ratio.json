@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "period": "1500-1549",
+      "ity_types": 86,
+      "ness_types": 97,
+      "type_ratio": 0.46994535519125685,
+      "tokens": 3361290,
+      "texts": 72
+    },
+    {
+      "period": "1550-1599",
+      "ity_types": 175,
+      "ness_types": 202,
+      "type_ratio": 0.46419098143236076,
+      "tokens": 5985508,
+      "texts": 169
+    },
+    {
+      "period": "1600-1649",
+      "ity_types": 277,
+      "ness_types": 334,
+      "type_ratio": 0.4533551554828151,
+      "tokens": 10240375,
+      "texts": 244
+    },
+    {
+      "period": "1650-1699",
+      "ity_types": 282,
+      "ness_types": 306,
+      "type_ratio": 0.47959183673469385,
+      "tokens": 2237232,
+      "texts": 141
+    },
+    {
+      "period": "1700-1749",
+      "ity_types": 364,
+      "ness_types": 508,
+      "type_ratio": 0.41743119266055045,
+      "tokens": 14357590,
+      "texts": 546
+    },
+    {
+      "period": "1750-1799",
+      "ity_types": 475,
+      "ness_types": 603,
+      "type_ratio": 0.44063079777365494,
+      "tokens": 41457903,
+      "texts": 1348
+    },
+    {
+      "period": "1800-1849",
+      "ity_types": 239,
+      "ness_types": 202,
+      "type_ratio": 0.5419501133786848,
+      "tokens": 702280,
+      "texts": 24
+    }
+  ],
+  "trend_rho": 0.0,
+  "trend_p": 1.0,
+  "n_texts": 2544,
+  "n_perm": 2000
+}

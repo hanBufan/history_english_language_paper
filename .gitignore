@@ -1,0 +1,24 @@
+# data & large artifacts (never commit raw corpora or model files)
+data/raw/
+data/cache/
+*.parquet
+*.jsonl
+tokenizers_cache/
+*.png.tmp
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+
+# checkpoints (kept small; comment out to version them)
+results/checkpoints/
+results/run*/
+results/checkpoints/
+data/
+tokenizers_cache/

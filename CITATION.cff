@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "Reproducing -ity/-ness suffix competition on open corpora, with a tokenizer coda"
+message: "If you use this code, please cite it and the underlying papers (see REFERENCES.md)."
+type: software
+authors:
+  - given-names: Harry
+    family-names: ""
+keywords:
+  - morphological productivity
+  - suffix competition
+  - Early Modern English
+  - corpus linguistics
+  - subword tokenization
+  - reproducibility
+license: MIT
+date-released: 2026-06-18
+references:
+  - type: article
+    authors:
+      - family-names: Rodríguez-Puente
+        given-names: Paula
+    title: "Register Variation in Word-formation Processes: The Development of -ity and -ness in Early Modern English"
+    journal: "International Journal of English Studies"
+    volume: 20
+    issue: 2
+    start: 145
+    end: 167
+    year: 2020
+    doi: 10.6018/ijes.364261
+  - type: article
+    authors:
+      - family-names: Rodríguez-Puente
+        given-names: Paula
+      - family-names: Säily
+        given-names: Tanja
+      - family-names: Suomela
+        given-names: Jukka
+    title: "New methods for analysing diachronic suffix competition across registers: How -ity gained ground on -ness in Early Modern English"
+    journal: "International Journal of Corpus Linguistics"
+    volume: 27
+    issue: 4
+    start: 506
+    end: 528
+    year: 2022
+    doi: 10.1075/ijcl.22014.rod
